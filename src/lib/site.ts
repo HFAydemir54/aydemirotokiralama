@@ -50,12 +50,21 @@ export const SITE_DESCRIPTION =
   "Pendik'te araç ve araba kiralama (rent a car). Günlük ₺2.000'den başlayan fiyatlar, depozito yok, 7/24 açık. Sabiha Gökçen Havalimanı'na araç getiriyoruz.";
 
 /**
+ * Günlük kilometre sınırı (km). Sitedeki tüm metinler, SSS'ler, blog yazıları
+ * ve yapay zekâ dosyaları (llms.txt, /ai/*.json) buradan beslenir — sınır
+ * değişirse yalnızca bu sayıyı güncelleyin. İçerik değiştiği için ilgili
+ * sayfaların güncelleme tarihlerini (HOME_UPDATED, lib/seo.ts → PAGE_UPDATED,
+ * data/* → updatedAt) de ilerletmeyi unutmayın.
+ */
+export const DAILY_KM_LIMIT = 250;
+
+/**
  * Ana sayfanın son içerik güncellemesi. Sayfada görünür tarih, WebPage
  * schema'sı ve sitemap aynı değeri kullanır. Ana sayfa içeriğini
  * değiştirdiğinizde bu tarihi de güncelleyin (her build'de "bugün" YAZMAYIN —
  * sahte tazelik sinyali olur, bkz. sitemap.ts).
  */
-export const HOME_UPDATED = "2026-11-23";
+export const HOME_UPDATED = "2026-12-10";
 
 /** Ön-doldurulmuş WhatsApp linki üretir. */
 export function waLink(message: string): string {

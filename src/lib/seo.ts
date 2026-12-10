@@ -75,13 +75,13 @@ export function pageMetadata({
  * beslenir.
  */
 export const PAGE_UPDATED = {
-  "/arac-kiralama": "2026-09-14",
-  "/sabiha-gokcen-arac-kiralama": "2026-11-23",
-  "/kiralama-kosullari": "2026-11-23",
-  // İçerik data/faq.ts'ten; SSS'ler 23.11.2026'da güncellendi.
-  "/sss": "2026-11-23",
+  "/arac-kiralama": "2026-12-10",
+  "/sabiha-gokcen-arac-kiralama": "2026-12-10",
+  "/kiralama-kosullari": "2026-12-10",
+  // İçerik data/faq.ts'ten; SSS'ler 10.12.2026'da güncellendi.
+  "/sss": "2026-12-10",
   "/iletisim": "2026-08-01",
-  "/hakkimizda": "2026-11-23",
+  "/hakkimizda": "2026-12-10",
 } as const;
 
 /** /araclar listesi araç verisinden oluşur: en son güncellenen aracın tarihi. */

@@ -8,7 +8,7 @@
  * ⚠️ İçerik yalnızca DOĞRULANMIŞ koşullara dayanır:
  *   - Minimum kiralama süresi 1 gün
  *   - Günlük fiyatlar sabit; haftalık ve aylık fiyatlar süreye göre değişiyor
- *   - Günlük 200 km sınırı
+ *   - Günlük km sınırı (değer: lib/site.ts → DAILY_KM_LIMIT)
  *   - Depozito yok; ön rezervasyonda kapora
  *   - Nakit veya havale; kredi kartı geçmiyor
  *   - Teslim Pendik ofisinden, Sabiha Gökçen'e araç getiriliyor
@@ -20,6 +20,8 @@
  * hiçbir hizmet yazılmaz. Üç sayfanın `benefits`, `bestFor` ve `notes`
  * alanları birbirinden farklı olmalıdır.
  */
+
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 export type Duration = {
   slug: string;
@@ -43,7 +45,7 @@ export const durations: Duration[] = [
     name: "Günlük",
     title: "Günlük Araç Kiralama | 1 Günden İtibaren",
     description:
-      "Günlük araç kiralama — 1 günden itibaren, Pendik ofisimizden teslim. Depozito yok, günlük 200 km, 7/24 açık. Güncel günlük fiyatlar.",
+      `Günlük araç kiralama — 1 günden itibaren, Pendik ofisimizden teslim. Depozito yok, günlük ${DAILY_KM_LIMIT} km, 7/24 açık. Güncel günlük fiyatlar.`,
     h1: "Günlük Araç Kiralama",
     intro:
       "Minimum kiralama süremiz 1 gündür. Günlük kiralama; kendi aracı serviste olanlar, şehir dışından kısa süreliğine gelenler ve gün içinde birden fazla noktaya gitmesi gereken iş seyahatleri için en esnek seçenek. Aracı teslim aldığınız saatte, ertesi gün aynı saatte iade edersiniz.",
@@ -72,14 +74,14 @@ export const durations: Duration[] = [
     notes: [
       {
         title: "Kilometre sınırı",
-        text: "Günlük 200 km sınırı uygulanır. Şehir içi kullanım için fazlasıyla yeterlidir; şehir dışına çıkacaksanız rezervasyon sırasında konuşalım.",
+        text: `Günlük ${DAILY_KM_LIMIT} km sınırı uygulanır. Şehir içi kullanım için fazlasıyla yeterlidir; şehir dışına çıkacaksanız rezervasyon sırasında konuşalım.`,
       },
       {
         title: "Önceden ayırtma",
         text: "Aracı ileri bir tarih için ayırtmak isterseniz kapora alıyoruz. Yoğun dönemlerde önceden yazmanızda fayda var.",
       },
     ],
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "haftalik-arac-kiralama",
@@ -115,14 +117,14 @@ export const durations: Duration[] = [
     notes: [
       {
         title: "Kilometre sınırı",
-        text: "Günlük 200 km sınırı haftalık kiralamalarda da geçerlidir. Uzun yol planınız varsa baştan konuşalım.",
+        text: `Günlük ${DAILY_KM_LIMIT} km sınırı haftalık kiralamalarda da geçerlidir. Uzun yol planınız varsa baştan konuşalım.`,
       },
       {
         title: "Araç müsaitliği",
         text: "Filomuzda dört araç bulunuyor. Uzun süreli kiralamalarda müsaitlik sınırlı olabildiği için önceden yazmanızı öneririz.",
       },
     ],
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "aylik-arac-kiralama",
@@ -160,7 +162,7 @@ export const durations: Duration[] = [
     notes: [
       {
         title: "Kilometre planı",
-        text: "Günlük 200 km sınırı uzun dönem kiralamalarda da geçerli. Aylık ortalama kaç km yapacağınızı baştan konuşmakta fayda var.",
+        text: `Günlük ${DAILY_KM_LIMIT} km sınırı uzun dönem kiralamalarda da geçerli. Aylık ortalama kaç km yapacağınızı baştan konuşmakta fayda var.`,
       },
       {
         title: "Ödeme",
@@ -171,7 +173,7 @@ export const durations: Duration[] = [
         text: "Daha uzun süreli ihtiyaçlar için uzun dönem ve yıllık araç kiralama sayfamıza bakabilirsiniz.",
       },
     ],
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     // İşletme sahibi 23 Kasım 2026'da uzun dönem/yıllık kiralama yaptıklarını,
@@ -210,14 +212,14 @@ export const durations: Duration[] = [
     notes: [
       {
         title: "Kilometre planı",
-        text: "Günlük 200 km sınırı uzun dönem kiralamalarda da geçerli. Aylık ortalama kaç km yapacağınızı teklif aşamasında konuşalım.",
+        text: `Günlük ${DAILY_KM_LIMIT} km sınırı uzun dönem kiralamalarda da geçerli. Aylık ortalama kaç km yapacağınızı teklif aşamasında konuşalım.`,
       },
       {
         title: "Ödeme",
         text: "Ödeme nakit veya banka havalesiyle yapılır; kredi kartı geçmemektedir.",
       },
     ],
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
 ];
 

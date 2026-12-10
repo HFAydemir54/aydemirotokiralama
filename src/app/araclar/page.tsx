@@ -8,6 +8,7 @@ import UpdatedNote from "@/components/UpdatedNote";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { FLEET_UPDATED, pageMetadata, withBrand } from "@/lib/seo";
 import { availableVehicles, hasVehicles } from "@/data/vehicles";
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 const DESCRIPTION =
   "Aydemir Oto Kiralama araç filosu. Günlük, haftalık ve aylık kiralama; Pendik ve Sabiha Gökçen Havalimanı teslim. Güncel araç ve fiyat bilgisi için bize yazın.";
@@ -58,7 +59,7 @@ export default function VehiclesPage() {
             {[
               ["Yaş sınırı yok", "En az 2 yıllık ehliyet yeterli"],
               ["Depozito yok", "Önceden ayırtmak isterseniz kapora alınır"],
-              ["Günlük 200 km", "Uzun yol planınızı önceden konuşalım"],
+              [`Günlük ${DAILY_KM_LIMIT} km`, "Uzun yol planınızı önceden konuşalım"],
               ["7/24 açık", "Teslim saatini siz belirleyin"],
             ].map(([t, d]) => (
               <div

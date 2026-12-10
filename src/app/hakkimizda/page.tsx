@@ -6,7 +6,7 @@ import WhatsAppCta from "@/components/WhatsAppCta";
 import UpdatedNote from "@/components/UpdatedNote";
 import { aboutPageSchema, breadcrumbSchema } from "@/lib/schema";
 import { PAGE_UPDATED, pageMetadata, withBrand } from "@/lib/seo";
-import { ADDRESS_ONE_LINE, SITE } from "@/lib/site";
+import { ADDRESS_ONE_LINE, DAILY_KM_LIMIT, SITE } from "@/lib/site";
 import { availableVehicles } from "@/data/vehicles";
 
 /**
@@ -82,7 +82,7 @@ export default function AboutPage() {
               </li>
               <li>Depozito almıyoruz. Yaş sınırı yok; en az 2 yıllık ehliyet yeterli.</li>
               <li>Ödeme nakit veya havale ile yapılır; kredi kartı geçmemektedir.</li>
-              <li>Günlük 200 km kilometre sınırı uygulanır.</li>
+              <li>Günlük {DAILY_KM_LIMIT} km kilometre sınırı uygulanır.</li>
               <li>Tüm araçlarımız sigortalı ve kaskoludur; bakımlarını biz yapıyoruz.</li>
             </ul>
             <p>

@@ -10,7 +10,7 @@
  *   - Yaş sınırı YOK; ehliyetin en az 2 yıllık olması yeterli
  *   - Depozito ALINMIYOR; yalnızca önceden araç ayırtmak isteyenlerden kapora
  *   - Kredi kartı GEÇMİYOR; nakit veya havale
- *   - Günlük 200 km kilometre sınırı
+ *   - Günlük km sınırı (değer: lib/site.ts → DAILY_KM_LIMIT)
  *   - İptalde kapora iade edilmiyor
  *   - Havalimanına araç getiriliyor; diğer bölgelerde teslim ofisten yapılıyor
  *   - Ofis Sabiha Gökçen'e 15 dakika mesafede, 7/24 açık
@@ -20,6 +20,8 @@
  *   - Uzun dönem / yıllık kiralama yapılıyor, fiyat iletişimle veriliyor
  *     (23 Kasım 2026'da teyit edildi)
  */
+
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 export type Faq = { q: string; a: string };
 
@@ -47,7 +49,7 @@ export const homeFaqs: Faq[] = [
   },
   {
     q: "Günlük kilometre sınırı var mı?",
-    a: "Evet, günlük 200 km kilometre sınırı uygulanmaktadır. Daha fazla yol yapmayı planlıyorsanız rezervasyon sırasında bize belirtin.",
+    a: `Evet, günlük ${DAILY_KM_LIMIT} km kilometre sınırı uygulanmaktadır. Daha fazla yol yapmayı planlıyorsanız rezervasyon sırasında bize belirtin.`,
   },
   {
     q: "Sabiha Gökçen Havalimanı'ndan araç teslim alabilir miyim?",
@@ -79,7 +81,7 @@ export const extraFaqs: Faq[] = [
   },
   {
     q: "Kilometre sınırını aşarsam ne oluyor?",
-    a: "Günlük 200 km sınırı aşılırsa ek ücret uygulanır. Uzun yol planınız varsa rezervasyon sırasında belirtin, koşulları önceden netleştirelim.",
+    a: `Günlük ${DAILY_KM_LIMIT} km sınırı aşılırsa ek ücret uygulanır. Uzun yol planınız varsa rezervasyon sırasında belirtin, koşulları önceden netleştirelim.`,
   },
   {
     q: "Araçlar sigortalı mı?",
@@ -139,7 +141,7 @@ export function vehicleFaqs(vehicleName: string): Faq[] {
     },
     {
       q: `${vehicleName} için kilometre sınırı var mı?`,
-      a: "Tüm araçlarımızda olduğu gibi günlük 200 km kilometre sınırı uygulanmaktadır.",
+      a: `Tüm araçlarımızda olduğu gibi günlük ${DAILY_KM_LIMIT} km kilometre sınırı uygulanmaktadır.`,
     },
     {
       q: `${vehicleName} aracını Sabiha Gökçen Havalimanı'nda teslim alabilir miyim?`,

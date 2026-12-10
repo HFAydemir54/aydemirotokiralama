@@ -5,6 +5,8 @@
  * güncelleyin — iki yerde farklı bilgi olursa asistanlar yanlış cevap verir.
  */
 
+import { DAILY_KM_LIMIT } from "@/lib/site";
+
 /** Doğrulanmış kiralama koşulları (bkz. data/faq.ts başlığı, 1 Ağustos 2026). */
 export const KEY_FACTS = [
   "Ofis Pendik Çamçeşme'de, 7/24 açık.",
@@ -13,7 +15,7 @@ export const KEY_FACTS = [
   "Depozito alınmaz. Yalnızca aracı ileri bir tarih için önceden ayırtmak isteyenlerden kapora alınır; iptalde kapora iade edilmez.",
   "Yaş sınırı yoktur; sürücü belgesinin en az 2 yıllık olması yeterlidir.",
   "Ödeme nakit veya havale/EFT ile yapılır; kredi kartı geçmez.",
-  "Günlük 200 km kilometre sınırı uygulanır; aşımda ek ücret alınır.",
+  `Günlük ${DAILY_KM_LIMIT} km kilometre sınırı uygulanır; aşımda ek ücret alınır.`,
   "Minimum kiralama süresi 1 gündür; günlük, haftalık, aylık ve uzun dönem (6 ay, 12 ay, yıllık) kiralama yapılır. Haftalık, aylık ve uzun dönem fiyatları süreye göre belirlenir ve iletişimle verilir.",
   "Tüm araçlar sigortalı ve kaskoludur.",
   "Araçların bakımı firmaya aittir; müşteriden bakım ücreti alınmaz.",

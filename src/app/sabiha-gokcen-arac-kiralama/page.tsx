@@ -19,6 +19,7 @@ import { PAGE_UPDATED, pageMetadata } from "@/lib/seo";
 
 import { airportFaqs } from "@/data/faq";
 import { featuredVehicles, hasVehicles } from "@/data/vehicles";
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 const DESCRIPTION =
   "Sabiha Gökçen Havalimanı araç kiralama. Pendik ofisimiz havalimanına 15 dakika mesafede; havalimanına araç getiriyoruz. 7/24 açık, WhatsApp'tan rezervasyon.";
@@ -153,7 +154,7 @@ export default function AirportPage() {
               <li>Yaş sınırı yok; sürücü belgenizin en az 2 yıllık olması yeterli.</li>
               <li>Depozito almıyoruz. Aracı önceden ayırtmak isterseniz kapora alınır.</li>
               <li>Ödeme nakit veya havale ile yapılır; kredi kartı geçmemektedir.</li>
-              <li>Günlük 200 km kilometre sınırı uygulanır.</li>
+              <li>Günlük {DAILY_KM_LIMIT} km kilometre sınırı uygulanır.</li>
             </ul>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               Tüm koşulların ayrıntısı için{" "}

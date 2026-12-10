@@ -20,6 +20,7 @@ import { pageMetadata } from "@/lib/seo";
 
 import { getLocation, locations } from "@/data/locations";
 import { featuredVehicles, hasVehicles } from "@/data/vehicles";
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 /**
  * Lokasyon (ilçe) sayfaları: /pendik-arac-kiralama, /kartal-arac-kiralama ...
@@ -167,7 +168,7 @@ export default async function LocationPage(props: PageProps<"/[lokasyon]">) {
                 <dt className="font-medium text-primary">Şartlar</dt>
                 <dd className="mt-1 text-muted">
                   En az 2 yıllık ehliyet yeterli, yaş sınırı yok. Depozito
-                  alınmıyor. Günlük 200 km sınırı uygulanır.
+                  alınmıyor. Günlük {DAILY_KM_LIMIT} km sınırı uygulanır.
                 </dd>
               </div>
               <div>

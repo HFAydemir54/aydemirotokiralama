@@ -6,6 +6,7 @@ import WhatsAppCta from "@/components/WhatsAppCta";
 import UpdatedNote from "@/components/UpdatedNote";
 import { breadcrumbSchema, webPageSchema } from "@/lib/schema";
 import { PAGE_UPDATED, pageMetadata, withBrand } from "@/lib/seo";
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 const PATH = "/kiralama-kosullari";
 const UPDATED = PAGE_UPDATED[PATH];
@@ -99,7 +100,7 @@ export default function TermsPage() {
           <Section title="Kilometre sınırı">
             <p>
               Günlük{" "}
-              <strong className="font-semibold text-primary">200 km</strong>{" "}
+              <strong className="font-semibold text-primary">{DAILY_KM_LIMIT} km</strong>{" "}
               kilometre sınırı uygulanmaktadır. Sınırın aşılması durumunda ek
               ücret uygulanır. Uzun yol planınız varsa rezervasyon sırasında
               belirtin; koşulları önceden konuşalım.

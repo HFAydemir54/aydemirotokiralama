@@ -15,7 +15,7 @@
  *      - Yaş sınırı yok; en az 2 yıllık ehliyet
  *      - Depozito alınmıyor; ön rezervasyonda kapora, iptalde iade edilmiyor
  *      - Kredi kartı geçmiyor; nakit veya havale
- *      - Günlük 200 km sınırı
+ *      - Günlük km sınırı (değer: lib/site.ts → DAILY_KM_LIMIT)
  *      - Teslim Pendik Çamçeşme ofisinden; Sabiha Gökçen'e araç getiriliyor
  *      - Ofis 7/24 açık, havalimanına 15 dakika
  *      - Araçlar sigortalı ve kaskolu
@@ -30,6 +30,8 @@
  *      /sabiha-gokcen-arac-kiralama · /kiralama-kosullari · /sss · /iletisim
  * ============================================================================
  */
+
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 export type Block =
   | { type: "p"; text: string }
@@ -64,7 +66,7 @@ export const posts: Post[] = [
       "Güncel günlük fiyatlarımız, fiyatı neyin belirlediği ve teklif alırken hangi kalemleri sormanız gerektiği.",
     keyword: "pendik araç kiralama fiyatları",
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
     readingMinutes: 4,
     blocks: [
       {
@@ -96,7 +98,7 @@ export const posts: Post[] = [
           "**Kiralama süresi.** Süre uzadıkça günlük maliyet düşer. Haftalık ve aylık kiralamalarda tek gün fiyatının altına inen bir tutar çıkıyor.",
           "**Vites tipi.** Otomatik vitesli araçlar manuel muadillerine göre daha yüksek fiyatlı. Manuel kullanabiliyorsanız Peugeot 301 en ekonomik seçeneğimiz.",
           "**Sezon.** Yaz ayları, resmi tatiller ve bayram dönemlerinde talep artıyor. Bu dönemlerde araç bulmak da zorlaşıyor; önceden rezervasyon yaptırmanızı öneririz.",
-          "**Kullanacağınız kilometre.** Günlük 200 km sınırımız var. Şehirlerarası bir plan yapıyorsanız bunu baştan konuşalım.",
+          `**Kullanacağınız kilometre.** Günlük ${DAILY_KM_LIMIT} km sınırımız var. Şehirlerarası bir plan yapıyorsanız bunu baştan konuşalım.`,
         ],
       },
       { type: "h2", text: "Fiyata neler dahil?" },
@@ -140,7 +142,7 @@ export const posts: Post[] = [
       "Havalimanına araç getirme sürecinin adımları, gerekli belgeler ve teslim öncesi yapmanız gerekenler.",
     keyword: "sabiha gökçen araç kiralama nasıl yapılır",
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
     readingMinutes: 4,
     blocks: [
       {
@@ -187,7 +189,7 @@ export const posts: Post[] = [
       {
         type: "ul",
         items: [
-          "Günlük 200 km kilometre sınırı uygulanıyor.",
+          `Günlük ${DAILY_KM_LIMIT} km kilometre sınırı uygulanıyor.`,
           "Depozito almıyoruz.",
           "Araçlarımız sigortalı ve kaskoludur.",
           "Kapora vererek ayırttığınız bir rezervasyonu iptal ederseniz kapora iade edilmiyor.",
@@ -213,7 +215,7 @@ export const posts: Post[] = [
       "Araba kiralamak için gereken belgeler, ehliyet süresi şartı ve tüm kiralama koşullarının özeti.",
     keyword: "araç kiralama gerekli belgeler",
     publishedAt: "2026-08-01",
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
     readingMinutes: 3,
     blocks: [
       {
@@ -229,7 +231,7 @@ export const posts: Post[] = [
           "Yaş sınırı yok",
           "Depozito yok; yalnızca aracı önceden ayırtmak isterseniz kapora alınır",
           "Ödeme nakit veya havale ile; kredi kartı geçmiyor",
-          "Günlük 200 km kilometre sınırı",
+          `Günlük ${DAILY_KM_LIMIT} km kilometre sınırı`,
         ],
       },
       { type: "h2", text: "Yanınızda olması gerekenler" },
@@ -439,7 +441,7 @@ export const posts: Post[] = [
       "Bir günlüğüne araç kiralarken araç seçimi, kilometre planı ve İstanbul trafiğine özgü püf noktaları.",
     keyword: "istanbul günlük araç kiralama",
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
     readingMinutes: 4,
     blocks: [
       {
@@ -464,7 +466,7 @@ export const posts: Post[] = [
       { type: "h2", text: "Kilometre planınızı önceden yapın" },
       {
         type: "p",
-        text: "Günlük 200 km kilometre sınırımız var. Şehir içi kullanım için bu sınır çoğu ihtiyacı fazlasıyla karşılıyor. Ancak aynı gün içinde şehir dışına çıkmayı planlıyorsanız (örneğin Şile, Ağva veya Sapanca yönü) bunu rezervasyon sırasında konuşalım.",
+        text: `Günlük ${DAILY_KM_LIMIT} km kilometre sınırımız var. Şehir içi kullanım için bu sınır çoğu ihtiyacı fazlasıyla karşılıyor. Ancak aynı gün içinde şehir dışına çıkmayı planlıyorsanız (örneğin Şile, Ağva veya Sapanca yönü) bunu rezervasyon sırasında konuşalım.`,
       },
       { type: "h2", text: "Trafiği hesaba katın" },
       {
@@ -489,7 +491,7 @@ export const posts: Post[] = [
       "Sözleşmeyi imzalamadan önce kontrol etmeniz gereken maddeler ve en sık yapılan hatalar.",
     keyword: "araç kiralarken nelere dikkat edilmeli",
     publishedAt: "2026-08-01",
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
     readingMinutes: 5,
     blocks: [
       {
@@ -509,7 +511,7 @@ export const posts: Post[] = [
       { type: "h2", text: "3. Kilometre sınırını netleştirin" },
       {
         type: "p",
-        text: "Günlük kilometre sınırı ve aşım durumunda ne olacağı sözleşmede yazılı olmalı. Bizde günlük sınır 200 km; şehirlerarası planınız varsa baştan konuşuyoruz.",
+        text: `Günlük kilometre sınırı ve aşım durumunda ne olacağı sözleşmede yazılı olmalı. Bizde günlük sınır ${DAILY_KM_LIMIT} km; şehirlerarası planınız varsa baştan konuşuyoruz.`,
       },
       { type: "h2", text: "4. Ödeme yöntemini önceden konuşun" },
       {

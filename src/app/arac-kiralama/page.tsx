@@ -16,7 +16,7 @@ import {
   webPageSchema,
 } from "@/lib/schema";
 import { PAGE_UPDATED, pageMetadata } from "@/lib/seo";
-import { formatPrice } from "@/lib/site";
+import { DAILY_KM_LIMIT, formatPrice } from "@/lib/site";
 import type { Faq } from "@/data/faq";
 import { availableVehicles, hasVehicles, minDailyPrice } from "@/data/vehicles";
 
@@ -68,7 +68,7 @@ const faqs: Faq[] = [
   },
   {
     q: "Kilometre sınırı var mı?",
-    a: "Günlük 200 km kilometre sınırı uygulanmaktadır.",
+    a: `Günlük ${DAILY_KM_LIMIT} km kilometre sınırı uygulanmaktadır.`,
   },
 ];
 
@@ -252,7 +252,7 @@ export default function CarRentalPage() {
             Kilometre sınırı ve kullanım
           </h3>
           <p>
-            Kiralamalarımızda günlük 200 km kilometre sınırı uygulanır. Şehir
+            Kiralamalarımızda günlük {DAILY_KM_LIMIT} km kilometre sınırı uygulanır. Şehir
             içi kullanımda bu sınır çoğu ihtiyaç için fazlasıyla yeterlidir.
             Şehir dışına çıkmayı veya uzun yol yapmayı planlıyorsanız bunu
             rezervasyon sırasında belirtmeniz, sürpriz bir durumla
@@ -307,7 +307,7 @@ export default function CarRentalPage() {
               <li>Yaş sınırı yok; sürücü belgenizin en az 2 yıllık olması yeterli.</li>
               <li>Depozito almıyoruz. Aracı önceden ayırtmak isterseniz kapora alınır.</li>
               <li>Ödeme nakit veya havale ile yapılır; kredi kartı geçmemektedir.</li>
-              <li>Günlük 200 km kilometre sınırı uygulanır.</li>
+              <li>Günlük {DAILY_KM_LIMIT} km kilometre sınırı uygulanır.</li>
               <li>Tüm araçlarımız sigortalı ve kaskoludur.</li>
             </ul>
             <p className="mt-3 text-sm leading-relaxed text-muted">

@@ -15,6 +15,8 @@
  * ulaşım bilgisi ve gerçek bir kullanım senaryosu yazın.
  */
 
+import { DAILY_KM_LIMIT } from "@/lib/site";
+
 export type Location = {
   slug: string;
   /** "Pendik" */
@@ -80,7 +82,7 @@ export const locations: Location[] = [
       },
     ],
     priority: 0.9,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "kurtkoy-arac-kiralama",
@@ -116,7 +118,7 @@ export const locations: Location[] = [
       },
     ],
     priority: 0.8,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "kartal-arac-kiralama",
@@ -144,7 +146,7 @@ export const locations: Location[] = [
       },
       {
         q: "Kartal'da günübirlik araç kiralayabilir miyim?",
-        a: "Evet, minimum kiralama süremiz 1 gün. Günlük araç kiralama fiyatlarımız ₺2.000'den başlıyor ve günlük 200 km sınırı uygulanıyor.",
+        a: `Evet, minimum kiralama süremiz 1 gün. Günlük araç kiralama fiyatlarımız ₺2.000'den başlıyor ve günlük ${DAILY_KM_LIMIT} km sınırı uygulanıyor.`,
       },
       {
         q: "Kartal'a araç getiriyor musunuz?",
@@ -152,7 +154,7 @@ export const locations: Location[] = [
       },
     ],
     priority: 0.7,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "tuzla-arac-kiralama",
@@ -188,7 +190,7 @@ export const locations: Location[] = [
       },
     ],
     priority: 0.7,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "maltepe-arac-kiralama",
@@ -223,7 +225,7 @@ export const locations: Location[] = [
       },
     ],
     priority: 0.6,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "sancaktepe-arac-kiralama",
@@ -238,7 +240,7 @@ export const locations: Location[] = [
       "Sancaktepe'den ofisimize TEM otoyolu ve Kurtköy bağlantısı üzerinden ulaşılıyor. Sabiha Gökçen Havalimanı yönü de aynı güzergâh üzerinde.",
     distance: "Ofisimize yaklaşık 15 km",
     useCase:
-      "TEM otoyoluna yakınlığı nedeniyle Sancaktepe'den araç kiralayan misafirlerimizin bir kısmı şehirlerarası yolculuk planlıyor. Bu durumda günlük 200 km kilometre sınırını rezervasyon sırasında konuşmakta fayda var.",
+      `TEM otoyoluna yakınlığı nedeniyle Sancaktepe'den araç kiralayan misafirlerimizin bir kısmı şehirlerarası yolculuk planlıyor. Bu durumda günlük ${DAILY_KM_LIMIT} km kilometre sınırını rezervasyon sırasında konuşmakta fayda var.`,
     nearby: [
       "kurtkoy-arac-kiralama",
       "pendik-arac-kiralama",
@@ -251,7 +253,7 @@ export const locations: Location[] = [
       },
       {
         q: "Sancaktepe'den kiraladığım araçla şehir dışına çıkabilir miyim?",
-        a: "Günlük 200 km kilometre sınırı uygulanıyor; sınır aşılırsa ek ücret alınır. Şehirlerarası bir yolculuk planlıyorsanız rezervasyon sırasında belirtin, koşulları önceden netleştirelim.",
+        a: `Günlük ${DAILY_KM_LIMIT} km kilometre sınırı uygulanıyor; sınır aşılırsa ek ücret alınır. Şehirlerarası bir yolculuk planlıyorsanız rezervasyon sırasında belirtin, koşulları önceden netleştirelim.`,
       },
       {
         q: "Sancaktepe'ye kiralık araç teslim ediyor musunuz?",
@@ -259,7 +261,7 @@ export const locations: Location[] = [
       },
     ],
     priority: 0.6,
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "istanbul-arac-kiralama",
@@ -274,13 +276,13 @@ export const locations: Location[] = [
       "Ofisimiz Anadolu Yakası'nda, Marmaray ve M4 metro hatlarının geçtiği Pendik'te. Şehrin farklı noktalarından toplu taşımayla ulaşım mümkün.",
     distance: "Anadolu Yakası'nın merkezinde",
     useCase:
-      "İstanbul'da araç kiralarken en çok karşılaşılan sorunlar teslim noktası ve trafik kaynaklı gecikmeler. Ofisimizin Sabiha Gökçen Havalimanı'na yakınlığı, uçuşla gelen misafirlerimiz için ulaşımı kolaylaştırıyor. Şehir içi kullanımda günlük 200 km sınırı çoğu ihtiyacı karşılıyor.",
+      `İstanbul'da araç kiralarken en çok karşılaşılan sorunlar teslim noktası ve trafik kaynaklı gecikmeler. Ofisimizin Sabiha Gökçen Havalimanı'na yakınlığı, uçuşla gelen misafirlerimiz için ulaşımı kolaylaştırıyor. Şehir içi kullanımda günlük ${DAILY_KM_LIMIT} km sınırı çoğu ihtiyacı karşılıyor.`,
     nearby: [
       "pendik-arac-kiralama",
       "kartal-arac-kiralama",
     ],
     priority: 0.7,
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
 ];
 

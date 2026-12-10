@@ -97,7 +97,7 @@ export const vehicles: Vehicle[] = [
     monthlyPrice: null,
     available: true,
     featured: true,
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "fiat-egea-kiralama",
@@ -114,7 +114,7 @@ export const vehicles: Vehicle[] = [
     monthlyPrice: null,
     available: true,
     featured: true,
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "renault-taliant-kiralama",
@@ -131,7 +131,7 @@ export const vehicles: Vehicle[] = [
     monthlyPrice: null,
     available: true,
     featured: true,
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "peugeot-301-kiralama",
@@ -148,7 +148,7 @@ export const vehicles: Vehicle[] = [
     monthlyPrice: null,
     available: true,
     featured: true,
-    updatedAt: "2026-08-01",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "renault-clio-manuel-kiralama",
@@ -165,7 +165,7 @@ export const vehicles: Vehicle[] = [
     weeklyPrice: null,
     monthlyPrice: null,
     available: true,
-    updatedAt: "2026-09-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "renault-megane-kiralama",
@@ -182,7 +182,7 @@ export const vehicles: Vehicle[] = [
     monthlyPrice: null,
     available: true,
     featured: true,
-    updatedAt: "2026-09-23",
+    updatedAt: "2026-12-10",
   },
   {
     slug: "fiat-doblo-kiralama",
@@ -206,7 +206,7 @@ export const vehicles: Vehicle[] = [
       "Kiralık Fiat Doblo: 2025 model, otomatik, dizel, 5 kişilik hafif ticari araç. Günlük, haftalık ve aylık ticari araç kiralama; depozito yok, Pendik ofisinden teslim.",
     intro:
       "Fiat Doblo, geniş iç hacmiyle hafif ticari araç arayanlar için pratik bir seçenek: malzeme ya da ekipman taşımak, taşınmak veya kalabalık bagajla yolculuk yapmak için uygun. Filomuzdaki Doblo 2025 model, otomatik vitesli ve dizel. Günlük, haftalık ve aylık ticari araç kiralama yapıyoruz; fiyat için WhatsApp'tan yazmanız yeterli.",
-    updatedAt: "2026-11-23",
+    updatedAt: "2026-12-10",
   },
 ];
 

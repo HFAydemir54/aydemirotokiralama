@@ -26,6 +26,7 @@ import {
   vehicleTitle,
   type Vehicle,
 } from "@/data/vehicles";
+import { DAILY_KM_LIMIT } from "@/lib/site";
 
 /**
  * Araç detay sayfası altyapısı.
@@ -216,7 +217,7 @@ export default async function VehiclePage(props: PageProps<"/araclar/[slug]">) {
                 ["Yaş şartı", "Yaş sınırı uygulanmıyor"],
                 ["Ehliyet", "En az 2 yıllık sürücü belgesi"],
                 ["Depozito", "Alınmıyor; önceden ayırtmak isterseniz kapora"],
-                ["Kilometre", "Günlük 200 km"],
+                ["Kilometre", `Günlük ${DAILY_KM_LIMIT} km`],
                 ["Ödeme", "Nakit veya havale (kredi kartı geçmiyor)"],
               ].map(([k, v]) => (
                 <div key={k} className="flex gap-4 border-b border-border pb-3">
