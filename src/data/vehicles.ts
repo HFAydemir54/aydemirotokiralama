@@ -4,7 +4,7 @@
  * Sitedeki tüm araç bilgisi buradan gelir. Dizi boşaltılırsa araç bölümleri
  * otomatik olarak "Araç Filomuz Yakında" durumuna döner.
  *
- * MEVCUT DURUM: 7 araç kaydı (Clio'dan 2 adet), hepsinin fotoğrafı var.
+ * MEVCUT DURUM: 8 araç kaydı (Clio'dan 2 adet), hepsinin fotoğrafı var.
  * Girilmemiş alanlar: bagaj hacmi, haftalık/aylık fiyat — sitede hiç
  * görünmüyorlar, uydurma değer yazılmadı.
  *
@@ -207,6 +207,27 @@ export const vehicles: Vehicle[] = [
     intro:
       "Fiat Doblo, geniş iç hacmiyle hafif ticari araç arayanlar için pratik bir seçenek: malzeme ya da ekipman taşımak, taşınmak veya kalabalık bagajla yolculuk yapmak için uygun. Filomuzdaki Doblo 2025 model, otomatik vitesli ve dizel. Günlük, haftalık ve aylık ticari araç kiralama yapıyoruz; fiyat için WhatsApp'tan yazmanız yeterli.",
     updatedAt: "2026-12-10",
+  },
+  {
+    slug: "nissan-qashqai-kiralama",
+    brand: "Nissan",
+    model: "Qashqai",
+    year: 2023,
+    image: "/araclar/nissan-qashqai.jpg",
+    transmission: "Otomatik",
+    fuel: "Hibrit",
+    engine: "1.5 e-Power",
+    seats: 5,
+    // Fiyat araca ve süreye göre veriliyor → sitede "Fiyat için iletişime geçin".
+    dailyPrice: null,
+    weeklyPrice: null,
+    monthlyPrice: null,
+    available: true,
+    // Ana sayfada en fazla 6 öne çıkan araç gösteriliyor ve 6'sı dolu;
+    // Qashqai /araclar listesinde, kendi sayfasında ve sitemap'te yer alır.
+    intro:
+      "Nissan Qashqai, yüksek sürüş pozisyonu ve geniş iç hacmiyle aile yolculukları ve şehir dışı seyahatler için konforlu bir SUV. Filomuzdaki Qashqai 2023 model, 1.5 e-Power hibrit motorlu ve otomatik vitesli. Günlük, haftalık ve aylık kiralama yapıyoruz; fiyat için WhatsApp'tan yazmanız yeterli.",
+    updatedAt: "2026-12-17",
   },
 ];
 
