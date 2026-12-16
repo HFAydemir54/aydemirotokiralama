@@ -134,21 +134,24 @@ export const vehicles: Vehicle[] = [
     updatedAt: "2026-12-10",
   },
   {
-    slug: "peugeot-301-kiralama",
-    brand: "Peugeot",
-    model: "301",
-    year: 2018,
-    image: "/araclar/peugeot-301.jpg",
-    transmission: "Manuel",
-    fuel: "Dizel",
-    engine: "1.5",
+    slug: "nissan-qashqai-kiralama",
+    brand: "Nissan",
+    model: "Qashqai",
+    year: 2023,
+    image: "/araclar/nissan-qashqai.jpg",
+    transmission: "Otomatik",
+    fuel: "Hibrit",
+    engine: "1.5 e-Power",
     seats: 5,
-    dailyPrice: 2000,
+    // Fiyat araca ve süreye göre veriliyor → sitede "Fiyat için iletişime geçin".
+    dailyPrice: null,
     weeklyPrice: null,
     monthlyPrice: null,
     available: true,
     featured: true,
-    updatedAt: "2026-12-10",
+    intro:
+      "Nissan Qashqai, yüksek sürüş pozisyonu ve geniş iç hacmiyle aile yolculukları ve şehir dışı seyahatler için konforlu bir SUV. Filomuzdaki Qashqai 2023 model, 1.5 e-Power hibrit motorlu ve otomatik vitesli. Günlük, haftalık ve aylık kiralama yapıyoruz; fiyat için WhatsApp'tan yazmanız yeterli.",
+    updatedAt: "2026-12-17",
   },
   {
     slug: "renault-clio-manuel-kiralama",
@@ -209,25 +212,22 @@ export const vehicles: Vehicle[] = [
     updatedAt: "2026-12-10",
   },
   {
-    slug: "nissan-qashqai-kiralama",
-    brand: "Nissan",
-    model: "Qashqai",
-    year: 2023,
-    image: "/araclar/nissan-qashqai.jpg",
-    transmission: "Otomatik",
-    fuel: "Hibrit",
-    engine: "1.5 e-Power",
+    slug: "peugeot-301-kiralama",
+    brand: "Peugeot",
+    model: "301",
+    year: 2018,
+    image: "/araclar/peugeot-301.jpg",
+    transmission: "Manuel",
+    fuel: "Dizel",
+    engine: "1.5",
     seats: 5,
-    // Fiyat araca ve süreye göre veriliyor → sitede "Fiyat için iletişime geçin".
-    dailyPrice: null,
+    dailyPrice: 2000,
     weeklyPrice: null,
     monthlyPrice: null,
     available: true,
-    // Ana sayfada en fazla 6 öne çıkan araç gösteriliyor ve 6'sı dolu;
-    // Qashqai /araclar listesinde, kendi sayfasında ve sitemap'te yer alır.
-    intro:
-      "Nissan Qashqai, yüksek sürüş pozisyonu ve geniş iç hacmiyle aile yolculukları ve şehir dışı seyahatler için konforlu bir SUV. Filomuzdaki Qashqai 2023 model, 1.5 e-Power hibrit motorlu ve otomatik vitesli. Günlük, haftalık ve aylık kiralama yapıyoruz; fiyat için WhatsApp'tan yazmanız yeterli.",
-    updatedAt: "2026-12-17",
+    // Ana sayfada en fazla 6 öne çıkan araç gösteriliyor; 301'in yerini
+    // Qashqai aldı. 301 /araclar listesinde ve kendi sayfasında yer alır.
+    updatedAt: "2026-12-10",
   },
 ];
 
